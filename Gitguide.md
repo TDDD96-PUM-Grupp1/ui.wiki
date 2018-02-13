@@ -1,5 +1,5 @@
 # Workflow
-Every task/feature should have its own branch from master. When the task/feature is done a [pull request](https://help.github.com/articles/about-pull-requests/) should be [created](https://help.github.com/articles/creating-a-pull-request/). The pull request can be accepted after it has passed tests and been reviewed.
+Every task/feature should have its own branch from master. When the task/feature is done a [pull request](https://help.github.com/articles/about-pull-requests/) should be [created](https://help.github.com/articles/creating-a-pull-request/). The pull request can be accepted after it has passed tests and been reviewed by another contributor.
 
 # Setup
 Clone the repository onto your own machine. This can be done through HTTPS or SSH.  
