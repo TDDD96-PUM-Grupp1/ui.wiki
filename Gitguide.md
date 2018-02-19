@@ -4,9 +4,9 @@ Every task/feature should have its own branch from master. When the task/feature
 # Setup
 Clone the repository onto your own machine. This can be done through HTTPS or SSH.  
 HTTPS:  
-`git clone https://github.com/TDDD96-PUM-Grupp1/game.git`  
+`git clone https://github.com/TDDD96-PUM-Grupp1/ui.git`  
 SSH:  
-`git clone git@github.com:TDDD96-PUM-Grupp1/game.git`
+`git clone git@github.com:TDDD96-PUM-Grupp1/ui.git`
 
 After cloning you should navigate into the new folder and set up your git config.  
 `git config user.name "Xxx Yyy"`  
