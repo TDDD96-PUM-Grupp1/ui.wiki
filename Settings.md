@@ -34,7 +34,7 @@ How many times in a row should a player be missing from a check with the service
 
 #Example:
 
-```JSON
+```js
 {
   skipmenu: false,
   defaultGamemode: 'Knock Off',
