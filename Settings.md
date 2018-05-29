@@ -25,12 +25,12 @@ How many times per second the game checks with the service to see if players are
 * **timeout_count** _number_  
 How many times in a row should a player be missing from a check with the service before they are assumed to be disconnected.
 * **service_name** _string_  
-???
+Address where the deepstream calls are located.
 * **auth** _map_  
 * * **id** _string_  
-???
+The id of the connection, can also be seen as the username of the deepstream connection.
 * * **password** _string_  
-???
+The hashed password of the connected id.
 
 #Example:
 
